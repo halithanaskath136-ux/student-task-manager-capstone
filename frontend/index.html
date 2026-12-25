@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Task Manager</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 18px; color: #202534; }
+    h1 { color: #273b75; }
+    form { display: flex; gap: 8px; margin: 24px 0; }
+    input { flex: 1; padding: 11px; border: 1px solid #bbc3d3; border-radius: 7px; }
+    button { padding: 10px 14px; border: 0; border-radius: 7px; background: #334e9a; color: white; cursor: pointer; }
+    li { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid #e5e8ef; }
+    li span { flex: 1; }
+    .done { text-decoration: line-through; color: #788094; }
+    #status { min-height: 1.4em; color: #9a3c25; }
+  </style>
+</head>
+<body>
+  <h1>Student Task Manager</h1>
+  <p>Add and manage study tasks. This demonstration is intended for dummy data only.</p>
+  <form id="task-form">
+    <input id="task-title" maxlength="160" placeholder="Enter a task" required>
+    <button type="submit">Add task</button>
+  </form>
+  <p id="status" role="status"></p>
+  <ul id="task-list"></ul>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+aws_region            = "ap-south-1"
+project_name          = "student-task-manager"
+alert_email           = "replace-with-your-email@example.com"
+backup_retention_days = 7
